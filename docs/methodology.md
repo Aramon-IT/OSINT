@@ -24,6 +24,8 @@ Use general-purpose and specialized search engines with advanced operators (site
 
 Check whether a username appears consistently across platforms using tools such as [Sherlock](../tools/username/sherlock.md), [Maigret](../tools/username/maigret.md), or the [WhatsMyName](../tools/username/whatsmyname.md) database. Treat every hit as unverified until manually confirmed.
 
+For a hosted option that also supports email and phone research, see [UserSearch](../tools/username/usersearch.md), including its professional-use eligibility and paid-data limitations.
+
 ## 6. Email Intelligence
 
 Check where an email address is registered ([Holehe](../tools/email/holehe.md), [Epieos](../tools/email/epieos.md)) and whether it appears in known breach datasets ([Have I Been Pwned](../tools/breach-intelligence/haveibeenpwned.md), [h8mail](../tools/breach-intelligence/h8mail.md)).

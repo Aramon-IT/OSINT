@@ -9,7 +9,7 @@
 A curated Open Source Intelligence toolkit and knowledge base for cybersecurity students, researchers, analysts, and authorized investigations.
 
 [![Official](https://img.shields.io/badge/status-official%20Aramon%20project-0a0a0a?style=flat-square&labelColor=111)](https://github.com/Aramon-IT)
-[![Tools](https://img.shields.io/badge/tools-32-0a0a0a?style=flat-square&labelColor=111)](#-tool-directory)
+[![Tools](https://img.shields.io/badge/tools-33-0a0a0a?style=flat-square&labelColor=111)](#-tool-directory)
 [![Categories](https://img.shields.io/badge/categories-13-0a0a0a?style=flat-square&labelColor=111)](#-tool-directory)
 [![License](https://img.shields.io/badge/license-MIT-0a0a0a?style=flat-square&labelColor=111)](LICENSE)
 [![Maintained](https://img.shields.io/badge/maintained-yes-0a0a0a?style=flat-square&labelColor=111)](CHANGELOG.md)
@@ -84,6 +84,7 @@ A high-signal selection — not an exhaustive list. Full write-up (install, usag
 | Username | [Sherlock](tools/username/sherlock.md) | Username enumeration across platforms | Beginner | ✅ Active |
 | Username | [Maigret](tools/username/maigret.md) | Deeper username investigation & reporting | Intermediate | ✅ Active |
 | Username | [WhatsMyName](tools/username/whatsmyname.md) | Open username-signature dataset | Beginner | ✅ Active |
+| Username | [UserSearch](tools/username/usersearch.md) | Professional username, email and phone research | Beginner | ✅ Active |
 | Email | [Holehe](tools/email/holehe.md) | Check email registration traces | Intermediate | ⚠️ Low activity |
 | Email | [Epieos](tools/email/epieos.md) | Email-to-identity lookup | Beginner | ✅ Active |
 | Domains | [Amass](tools/domains/amass.md) | Attack surface / asset discovery | Advanced | ✅ Active |
